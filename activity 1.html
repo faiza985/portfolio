@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+  <body>
+    <div class="container text-bg-danger-subtle ">
+  <!-- Content here -->
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navbar with Search</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #ffffff;
+      padding: 10px 20px;
+      color: rgb(236, 121, 146);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li {
+      margin-left: 20px;
+    }
+
+    .nav-links a {
+      color: rgb(222, 103, 152);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #c34e73;
+    }
+
+    .search-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-container input[type="text"] {
+      padding: 5px;
+      border: none;
+      border-radius: 3px;
+    }
+
+    .search-container button {
+      padding: 5px 10px;
+      margin-left: 5px;
+      border: none;
+      background-color: #fcbaca;
+      color: #000000;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .search-container {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #df7d9a;
+        padding: 10px 0;
+      }
+
+      .nav-links.active,
+      .search-container.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links li {
+        margin: 10px 0;
+      }
+
+      .search-container {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">⋆.𐙚 ̊My Portfolio Website୭ ˚. ᵎᵎ</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#">ᯓ★A Website</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Me And</a></li>
+      <li><a href="#">Myself୭ ˚. ᵎᵎ</a></li>
+    </ul>
+    <div class="search-container" id="search-container">
+      <input type="text" id="searchInput" placeholder="Search...">
+      <button onclick="search()">ᝰ.ᐟSearch</button>
+    </div>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-links').classList.toggle('active');
+      document.getElementById('search-container').classList.toggle('active');
+    }
+
+    function search() {
+      const query = document.getElementById('searchInput').value;
+      if (query.trim() !== '') {
+        alert('Searching for: ' + query);
+        // You can replace this with actual search logic or redirect
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+</div>
+<div class="container-sm">
+  <!-- Content here -->
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img style="height: 400px" src="https://i.pinimg.com/736x/3a/c4/14/3ac4147b64e0c44acda8de39659457b5.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img style="height: 400px" src="https://i.pinimg.com/736x/c5/08/71/c5087153282ac4aa875d0d24bf163ec0.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img style="height: 400px" src="https://i.pinimg.com/736x/3c/1e/29/3c1e29f2b610379071cba1f76d18fd04.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<br>
+<div class="container">
+  <!-- Content here -->
+   <style>
+  /* Default nav link style */
+  .nav-link {
+    color: #d55c7b;
+    transition: color 0.3s;
+  }
+
+  /* Hover effect */
+  .nav-link:hover {
+    color: #df5b7e;
+  }
+
+  /* Active link style (Scrollspy applies this class) */
+  .nav-link.active {
+    color: #fff !important;
+    background-color: #f3bccd !important;
+    border-radius: 5px;
+  }
+</style>
+
+  <div class="row">
+  <div class="col-4">
+    <nav id="navbar-example3" class="h-100 flex-column align-items-stretch pe-4 border-end">
+      <nav class="nav nav-pills flex-column">
+        <a class="nav-link" href="#item-1">˖ ᡣ𐭩 ⊹The Envionment I Live In౨ৎ˚₊</a>
+        <nav class="nav nav-pills flex-column">
+          <a class="nav-link ms-3 my-1" href="#item-1-1">𐙚⋆.˚My Goals౨ৎ˚₊</a>
+          <a class="nav-link ms-3 my-1" href="#item-1-2">₊˚⊹ ᰔMy Achievements⸝⸝.ᐟ⋆</a>
+        </nav>
+        <a class="nav-link" href="#item-2">⋆˙⟡About Me⋆˚꩜｡</a>
+          <nav class="nav nav-pills flex-column">
+          <a class="nav-link ms-3 my-1" href="#item-2-1">₊˚⊹ ᰔMy Family⋆˙⟡</a>
+          <a class="nav-link ms-3 my-1" href="#item-2-2">⋆˚𝜗𝜚˚⋆Studies⋆˚꩜｡</a>
+        </nav>    
+        <a class="nav-link" href="#item-3">♬⋆.˚My Hobbies༉‧₊˚.</a>
+        <nav class="nav nav-pills flex-column">
+          <a class="nav-link ms-3 my-1" href="#item-3-1">₊˚⊹ ᰔTravelling✮⋆˙</a>
+          <a class="nav-link ms-3 my-1" href="#item-3-2">₊˚⊹♡Some things I'm interested in୭˚. ᵎᵎ</a>
+        </nav>
+      </nav>
+    </nav>
+  </div>
+<div class="col-8">
+    <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scroll="true" class="scrollspy-example-2" tabindex="0">
+      <div id="item-1">
+        <h4>The Envionment I Live In</h4>
+        <p>The environment around me is pretty cooked, not gonna lie (Don't mind my gen-z slangs, get used to it◝(ᵔᗜᵔ)◜). I live in the village because city life is way too hard for me and I hate the schools. Nonetheless, this mall town/village is pretty cool and I'm happy with staying here. I mean there's no constant traffic and moaning of distressed chindren who didn't get the Ipad model they wanted. Imagine crying over caviar when you have a country to manage..(ᵕ-ᴗ-) Couldn't be me. Besides all that, I love staying in this half-jungle half-town package. I mean, I get to look around and see flowers and birds instead of cars and depression.. Pretty good deal if you ask me. I'm not judging the city folks who glaze their modern life butttt I don't think village people are the ones in need of 3 year therapy sessions (I think everyone needs help). </p>
+      </div>
+      <div id="item-1-1">
+        <h5>My Goals</h5>
+        <p>I'm confused a little on what I want to be when I grow up (•ᴗ•). The best option for me right now is that I take math and science seriously and become a IT tech, whatever they call it since that's one of the only things I'm passionate about.. Or fail in life and ask for spare change. The second option doesn't sound very..sweet, if you ask me. So yeah, I'll try out the first option. I'm bad at math if you didn't already know that. It's pretty obvious. I had to double check if 3 + 3 = 6 like 4 times because I thought my eyes were playing tricks on me. My calculator history is way more embarassing than my google history... It'd be a shame if someone leaked it worldwide. It's a matter of time someone does.</p>
+      </div>
+      <div id="item-1-2">
+        <h5>My Achievements</h5>
+        <p>Well how can I waste your time and make this small topic long so it looksgood in the website? ٩(ˊᗜˋ*)و Well first of all I've won like Two art contests because I'm creative like that (ㅅ´ ˘ `). It's not much but am I proud of it? Yes. I've also two a rhyme competetions? Is that what they call it? I have no idea. I've ranked first outdoor game contests multiple times. Well sometimes second or third but that doesn't count because I said so. (•⩊•) I have many certificates of coding too. </p>
+      </div>
+      <div id="item-2">
+        <h4>About Me</h4>
+        <p>You should already know a lot about me right now but if you don't now you will (¬`‸´¬). My name Faiza and I'm a 7th grader. I'm a female species that has constant mood swings. I have various personality traits that you will NOT understand if you don't know or don't talk to me. I like food, sleep and being quiet. I like meeting new people and talking to them if they have the same interests as me, pretty basic right? Well I listening to true crime documentaries, songs etc. You should alo listen to Rotten Mango on YouTube Because she's awesome and she explains crime documentaries with very easy words if you can't understand english well ദ്ദി(ᵔᗜᵔ). I love drawing and listening to music, it's my main source of happiness ( ˘͈ ᵕ ˘͈♡). Human interaction is very troublesome... I know I should socialize but do I like doing it? **Absolutely not**. Why would I want to interact with a Homo sapien that will judge everything I say and possibly shit talk about me with their friends and family? Hard pass... I also despise wearing big puffy and glittery dresses. Because hell no I do not want to look like a disco ball in the middle of a deppressing party I don't even want to be a part of. I don't like loud conversations or people screaming in my ear about something I can't understand because of the loudness. I also hate being in awkward situations. I hate being the centre of attention. Yes, I have stage fright. I like ranting about random things, play fun games and do fun things.</p>
+      </div>
+      <div id="item-2-1">
+        <h4>My Family</h4>
+        <p>Now you're about to hear the classic "My family" paragraph from second grade because how else are you supposed to explain family information? So yeah, my family has 4 members including me. My mom, dad, sister, and me, of course      ( ͡° ͜ʖ ͡°). My mom is a fitness trainer, oh so very cool. She's awesome don't get me wrong but she also is a female species and has random mood swings that'll take place randomly with no deadlines. Pure chaos and destruction... And then we have my father, the most humble man known to mankind. It's almost impossible to get him mad or angry which is very impressive. I'm proud of you dad. Keep up the good work (◉◡◉)... Last but not least, my sister. She's kind of dumb and she's not afraid to show it. She's in 5th grade btw. Not to mention she's also very creative...In abnormal ways to be specific. She used to throw my toys out the window when we were little ANDDD would gaslight us to the point where everyones blaming her age for it. We both know she knows what she was doing... You don't need to know about me. If you want you can read the about me section ◝(ᵔᗜᵔ)◜</p>
+      <div id="item-2-2">
+        <h4>Studies</h4>
+        <p>You thought I was gonna talk about my studies huh? Yeah, no ♡</p>
+      <div id="item-3">
+        <h4>My Hobbies</h4>
+        <p>My hobbies huh? I have a lot of them but I feel some of them are just not unique at all (╥‸╥)... I get it that hobbies are meant to entertain you and fullfil your desires but would it kill for my heart to want something awesome and abnormal instead of the boring, everyday drawing and painting? Like, come on.·°՞(っ-ᯅ-ς)՞°·. I'd rather collect rocks just to seem cool and different.. LOL people would bully me if they heard I was collecting rocks because they looked cool in this era. I mean, victorian people would straight up execute me.. I guess getting bullied is a little better. BTW!! Here's a drawing I did with my stupid mouse that is one more click from passing away 💔 </p>
+        <img src="idk bro leave me alone.png" class="rounded mx-auto d-block" alt="...">
+        <p>It's a random person from my imagination (•ᴗ•) Do you like it? Don't answer that.. I can't know if you do or don't <br> ¯\_(- > -)_/¯</p>
+      </div>
+      <div id="item-3-1">
+        <h5>Travelling</h5>
+        <p>I've always liked travelling tbh. It's just a very intruiging topic to me. I mean, it's very interesting, no? Well most of the time when I don't feel like going outside, everything feels like a hassle. It just feels stressful and forced... But aside from that I'm down to go anywhere and travel the world (ᵕ-ᴗ-). Have I travelled my entire country yet? Of course not!! But am I willing to travel to other countries and learn more about their culture and differences? Yessss! ٩(ˊᗜˋ*)و Well in this ecomony I don't think that's possible unless you're absolutely loaded with money and inheritence.. But it's worth a shot. You only live once and gotta fullfil the goals before you kick the bucket!</p>
+      </div>
+      <div id="item-3-2">
+        <h5>Some things I'm interested in</h5>
+        <p> </p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+    <div class="container">
+  <!-- Content here -->
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <style>
+    .card-container {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      width: 180px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .card p {
+      padding: 0 10px 10px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/96/b6/0e/96b60eb89a69bbe13e7dc5846164f59f.jpg" alt="Image 1">
+      <h3>Drawing</h3>
+      <p>I love drawing! You can't tell me you didn't wake up one day and think drawing wasn't your first hobby.. It's the classic excuse for wasting time when you don't have anything better to do~ 10/10 Hobby, would recommend.</p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/c6/29/af/c629af2f1ff4d03e041f5c8504c3467d.jpg" alt="Image 2">
+      <h3>Fashion</h3>
+      <p>Now we're talking~ Fashion is basically your second personality. It tells me everything I need to know about a person. Ever meet someone new and look at their clothes? Yeahhh, you know you get that vibe of laziness... You just don't wanna come out as judgemental.</p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/1a/5f/d1/1a5fd1507dddeb898505fbcf33a77ed2.jpg" alt="Image 3">
+      <h3>Music</h3>
+      <p>Music taste is very important to me, okay? My friends need to have the same music taste as me even if it's just metal rods ringing. Or else we can't be friends. If we're ever in my car, I let you pick the music and you play some country music??? You bet you're getting kicked out on the side of the road no questions asked. </p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/33/aa/b9/33aab998573177b1d2b43875817bc383.jpg" alt="Image 4">
+      <h3>Coding</h3>
+      <p>Ah, yes. Coding.. I love coding, it's one of the many things that I love doing. Do you think I'd be here sitting on this uncomfortable chair like a crusty old man, on my laptop right now at 4 in the morning writing this if I didn't like doing it? Hell NO??</p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/66/7e/fd/667efdbc64e5db02b063cce74171a00d.jpg" alt="Image 5">
+      <h3>Gaming</h3>
+      <p>Yes, I also love gaming. I know you're sitting there looking at this paragraph judging how many things I like.. Well too bad I like a ton of more things that I can't say here because it's a lot to talk about and I need to study for my exams. BACK to the gaming topic! I Have a lot of favourite games if I do say so myself, ahem ahem. One of my most beloved games are Honkai: Star Rail. No, I'm not a weeb, I just like pretty games with pretty characters who die horrible deaths.</p>
+    </div>
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/26/e5/03/26e50399a413609297e168840e969b1d.jpg" alt="Image 5">
+      <h3>Baking</h3>
+      <p>Yes I also LOVE baking!! Well...Not exactly baking, more like ruining the kitchen's structure. I mean, I wouldn't call it baking. It's just cooking random things TikTok shows me but I can't just say "oh yeah, I cook random things!"... best case scenario I tell someone I can bake and leave it at that because if they tell me to show them pictures or actually show them my baking I will pass away, respectfully.</p>
+    </div>
+    <style>
+  .flex-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #b62c5a; /* Light gray */
+    padding: 20px;
+  }
+
+  .flex-item {
+    background-color: #b62c5a; /* Bootstrap blue */
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+  }
+</style>
+
+    <div class="d-flex p-2">₊˚⊹♡This page is purely made by me and my fingers which are holding onto dear life LOL. I had a lot of fun making this for some reason and thank you if you read all that- Take this information as lightheartedly as you can because I'm not that serious and neither should this be ( ˶ˆᗜˆ˵ ) This is as family friendly as it can get tbh Idk why it's long.. I just spoke my mind and that's it⋆౨ৎ˚⟡˖ 
+    </div>
+    <style>
+  a {
+    color: #000000; /* Default link color (blue) */
+    text-decoration: none; /* Removes underline */
+  }
+
+  a:hover {
+    color: #ce286a; /* Darker blue on hover */
+    text-decoration: underline; /* Optional: underline on hover */
+  }
+
+  a:visited {
+    color: #e84c92; /* Gray for visited links */
+  }
+
+  a:active {
+    color: #e2357b; /* Orange when clicked */
+  }
+</style>
+<div class="container">
+  <!-- Content here -->
+    <p>✦Pinterest</p><a href="https://jp.pinterest.com/" target="_blank" rel="noopener noreferrer">Source for pics!!</a><br>
+    <br>
+    <p>✦Honkai: Star Rail</p><a href="https://hsr.hoyoverse.com/en-us/home?utm_source=hsrofficialweb&utm_medium=fab&utm_campaign=button" target="_blank" rel="noopener noreferrer">My favorite game!!</a>
+    </div>
+    <div class="container">
+  <!-- Content here -->
+    <p>✦Rotten Mango</p><a href="https://youtube.com/@rottenmangopod?si=fz5W4hY0gqgQewzp" target="_blank" rel="noopener noreferrer">Favorite crime documentary channel!!</a>
+    </div>
+    <div class="container">
+  <!-- Content here -->
+    <p>✦will Stetson</p><a href="https://youtube.com/@willstetson?si=s3UwgUa2UVGs_fnr" target="_blank" rel="noopener noreferrer">My favourite cover artist!!</a>
+    </div>
+    <div class="container">
+  <!-- Content here -->
+    <p>✦Click for surprise</p><a href="https://r74n.com/cook/" target="_blank" rel="noopener noreferrer">No, it's not a virus </a>
+    <br>
+    <p>✦Click for another surprise</p><a href="https://youtu.be/Aq5WXmQQooo?si=cIx-49km7B-vLosn" target="_blank" rel="noopener noreferrer">No, it's not a virus again</a>
+</div>
+  </div>
+</body>
+</html>
+
+</div>
+</div>
+</div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
